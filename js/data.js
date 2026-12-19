@@ -207,6 +207,7 @@ const PROJECTS = [
       "Blender 스크립트로 에셋 팩을 종별 glb 3D 모델로 변환",
     ],
     media: [
+      { src: "https://youtu.be/e8ZTu7YQ9fs", caption: "시연 영상 (1분)" },
       { src: "assets/images/zookeeper/ar-scan.jpg", caption: "AR 스캔 — 동물을 인식하면 3D 모델이 등장" },
       { src: "assets/images/zookeeper/care-feed.jpg", caption: "손동작 돌봄 — 먹이를 집어 알 위에 놓기" },
       { src: "assets/images/zookeeper/care-wash.jpg", caption: "손동작 돌봄 — 손으로 알 목욕시키기" },
@@ -216,7 +217,9 @@ const PROJECTS = [
       { src: "assets/images/zookeeper/rank-battle.jpg", caption: "랭크전 — 키운 동물로 카드 대전" },
       { src: "assets/images/zookeeper/dex.jpg", caption: "도감 — 종 정보와 3D 모델" },
     ],
-    links: {},
+    links: {
+      video: "https://youtu.be/e8ZTu7YQ9fs",
+    },
   },
 
   /* ===================== 🎮 대학교 · 개인 독학 ===================== */
