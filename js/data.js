@@ -174,6 +174,51 @@ const PROJECTS = [
     links: {},
   },
 
+  /* ===================== 🎮 대학교 · 개인 ===================== */
+  {
+    id: "zookeeper",
+    category: "game",
+    era: "대학교",
+    title: "Zookeeper",
+    subtitle: "동물을 찍어 모으고, 알을 키워 나만의 3D 동물원을 채우는 위치 기반 모바일 웹게임",
+    featured: true,
+    period: "2026.10 – 2026.12",
+    type: "Solo",
+    event: "고급파이썬프로그래밍 개인 프로젝트 (최종 발표 · 보고서 제출)",
+    role: "1인 개발 — 기획 · 설계 · 서버 · 화면 · AI 연동",
+    engine: "Python (NiceGUI)",
+    platform: ["Mobile Web"],
+    genre: "Location-based Collection · Raising",
+    tags: ["Python", "AI", "Computer Vision", "System Design", "Unit Test", "SQLite"],
+    thumbFit: "contain",
+    thumbnail: "assets/images/zookeeper/ar-scan.jpg",
+    summary: "동물원에서 동물을 찍으면 AI가 종을 판별해 도감에 등록하고, 받은 알을 걷기와 손동작 돌봄으로 부화시키는 게임. 29단계 개발 · pytest 582개.",
+    description:
+      "실제 동물원에서 동물을 찍어 도감에 등록하고, 받은 알을 걷기와 손동작 돌봄으로 부화 · 성장시켜 3D 동물원을 채우는 위치 기반 수집 · 육성 게임입니다. " +
+      "핵심 루프는 촬영 → 도감 등록 → 알 획득 → 걷기 · 손동작 돌봄 → 부화 · 성장 → 동물원 자동 배치이며, 인식 15종과 3D 모델 15개를 갖췄습니다. " +
+      "서버와 화면 모두 파이썬(NiceGUI + SQLite)으로 만들고, 카메라 AR · 지도 · 손 인식 같은 JS 부품은 파이썬 클래스로 감쌌습니다. " +
+      "판정은 모두 서버에서 하고 브라우저는 좌표와 사진만 보내도록 설계했습니다.",
+    contributions: [
+      "동물 인식 — YOLO(동물 위치) + OpenCLIP(15종 판별), 스캔 안정화 후 AR 힌트 표시 (three.js)",
+      "손동작 돌봄 — MediaPipe 손 좌표 21개로 쓰다듬기 · 밥주기 · 목욕 · 톡톡 부화 판정기 4개와 부정 동작 검사",
+      "육성 규칙 — 슬롯 3칸, 걷기 100m당 게이지 +1, 돌봄별 쿨타임 · 하루 횟수 제한, 크기 0.4 → 1.0배 성장",
+      "계층 설계 — web → services → domain / storage, 게임 규칙은 서버 · DB를 모르는 순수 파이썬 (Enum · frozen dataclass · Protocol · FakeClock)",
+      "pytest 582개 · 29단계 개발 기록 문서화, 사진 검사(pHash) · pandas 통계 · 랭크전 · 커뮤니티 기능",
+      "Blender 스크립트로 에셋 팩을 종별 glb 3D 모델로 변환",
+    ],
+    media: [
+      { src: "assets/images/zookeeper/ar-scan.jpg", caption: "AR 스캔 — 동물을 인식하면 3D 모델이 등장" },
+      { src: "assets/images/zookeeper/care-feed.jpg", caption: "손동작 돌봄 — 먹이를 집어 알 위에 놓기" },
+      { src: "assets/images/zookeeper/care-wash.jpg", caption: "손동작 돌봄 — 손으로 알 목욕시키기" },
+      { src: "assets/images/zookeeper/hatch-tap.jpg", caption: "검지로 알을 톡톡 쳐서 부화" },
+      { src: "assets/images/zookeeper/hatched.jpg", caption: "부화 — 아기 흑고니 탄생" },
+      { src: "assets/images/zookeeper/zoo.jpg", caption: "쿼터뷰 동물원 — 다 자란 동물 자동 배치" },
+      { src: "assets/images/zookeeper/rank-battle.jpg", caption: "랭크전 — 키운 동물로 카드 대전" },
+      { src: "assets/images/zookeeper/dex.jpg", caption: "도감 — 종 정보와 3D 모델" },
+    ],
+    links: {},
+  },
+
   /* ===================== 🎮 대학교 · 개인 독학 ===================== */
   {
     id: "sajibang-challenge",
