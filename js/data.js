@@ -160,7 +160,7 @@ const PROJECTS = [
     description:
       "원인 모를 빙하기가 찾아온 도시에서 추위와 약탈자를 피해 살아남는 쿼터뷰 생존 게임입니다. " +
       "기획 → 설계 → 설계 리뷰 → 구현 → 구현 리뷰 → 검증 단계로 문서를 남기며 시스템을 개발했고, " +
-      "팀원들이 Claude Code · Codex · Gemini CLI에서 같은 코딩 기준을 쓰도록 AI 작업 지침도 만들었습니다.",
+      "팀원들이 Claude Code · Codex · Gemini CLI에서 같은 코딩 기준을 쓰도록 AI 작업 지침도 만들었습니다. 시연 영상은 팀 빌드 플레이이며, 제가 맡은 스킬트리와 질병 · 부상 시스템은 영상에 나오지 않습니다.",
     contributions: [
       "스킬트리 시스템 — 6개 계열 · 계열별 경험치 · 선행 스킬 규칙을 엔진 독립 Core(asmdef) + ScriptableObject 설정으로 분리 설계",
       "스킬트리 EditMode 단위 테스트 약 40개 작성",
@@ -352,7 +352,7 @@ const PROJECTS = [
     tags: ["C#", "Rhythm", "Pixel Art"],
     thumbnail: "assets/images/pitchmaker/shot-02.jpg",
     summary: "곡에 맞춰 노트를 직접 채보하고, 버튼 · 판정 UI를 픽셀 아트로 만든 리듬 게임. Easy · Normal 난이도 완성.",
-    description: "동아리에서 진행한 리듬 게임 프로젝트로, 곡 타이밍에 맞춘 노트 데이터를 직접 찍고 판정 · 콤보 UI를 제작했습니다.",
+    description: "동아리에서 진행한 리듬 게임 프로젝트로, 곡 타이밍에 맞춘 노트 데이터를 직접 찍고 판정 · 콤보 UI를 제작했습니다. 완성본이 남아 있지 않아 영상에는 노트가 내려오는 플레이 일부만 담았습니다.",
     contributions: [
       "곡 타이밍에 맞춘 노트 채보 — Easy · Normal 난이도",
       "판정(Perfect · Great · Good · Miss) · 콤보 · 결과 화면 UI 픽셀 아트 제작",
