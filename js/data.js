@@ -111,13 +111,13 @@ const PROJECTS = [
     type: ["Competition", "Team"],
     event: "제1회 서울 플레이업 AI 게임 챌린지 (NC AI) 출품 · 수료",
     teamSize: 3,
-    role: "기획 · 개발 전담 (팀 KG)",
+    role: "개발 전담 · 기획서 작성 (팀 KG)",
     engine: "Unity",
     platform: ["PC"],
     genre: "3D 점프맵 (항아리류)",
     tags: ["C#", "Gameplay", "3D", "NC AI VARCO"],
     thumbnail: "assets/images/highseoul/shot-06.jpg",
-    summary: "NC AI가 주최한 제1회 서울 플레이업 AI 게임 챌린지에 3인 팀으로 출품한 3D 점프맵 게임. 기획과 개발 전체를 맡았습니다.",
+    summary: "NC AI가 주최한 제1회 서울 플레이업 AI 게임 챌린지에 3인 팀으로 출품한 3D 점프맵 게임. 개발 전체와 기획서 작성을 맡았습니다.",
     description:
       "서울의 높은 건물들을 점프맵 방식으로 올라가는 3D 항아리류 게임입니다. " +
       "고난이도보다는 올라가며 보이는 서울의 풍경과 장소 소개에 초점을 맞췄고, " +
