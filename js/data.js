@@ -143,8 +143,8 @@ const PROJECTS = [
     title: "White Out",
     subtitle: "빙하기 도시에서 살아남는 탑뷰 하드코어 생존 게임",
     featured: true,
-    status: "진행 중",
-    period: "2026.05 – 진행 중",
+    status: "개발 중단",
+    period: "2026.05 – 2026",
     type: ["Club", "Team"],
     event: "게임 개발 동아리 '데브널' · 경북 게임 페스티벌 출품",
     role: "게임플레이 프로그래머",
@@ -153,10 +153,10 @@ const PROJECTS = [
     genre: "Top-down Survival / PvE",
     tags: ["C#", "System Design", "UML", "Unit Test"],
     thumbnail: "assets/images/whiteout/class-diagram.svg",
-    summary: "동아리 데브널 팀 프로젝트. 경북 게임 페스티벌에 출품했고, 스킬트리 · 질병/부상 시스템 설계와 구현을 맡아 개발 중.",
+    summary: "동아리 데브널 팀 프로젝트. 경북 게임 페스티벌에 출품했고, 스킬트리 · 질병/부상 시스템 설계와 구현을 맡았습니다. 현재는 개발 중단.",
     description:
       "원인 모를 빙하기가 찾아온 도시에서 추위와 약탈자를 피해 살아남는 탑뷰 생존 게임입니다. " +
-      "기획 → 설계 → 설계 리뷰 → 구현 → 구현 리뷰 → 검증 단계로 문서를 남기며 시스템을 개발하고 있고, " +
+      "기획 → 설계 → 설계 리뷰 → 구현 → 구현 리뷰 → 검증 단계로 문서를 남기며 시스템을 개발했고, " +
       "팀원들이 Claude Code · Codex · Gemini CLI에서 같은 코딩 기준을 쓰도록 AI 작업 지침도 만들었습니다.",
     contributions: [
       "스킬트리 시스템 — 6개 계열 · 계열별 경험치 · 선행 스킬 규칙을 엔진 독립 Core(asmdef) + ScriptableObject 설정으로 분리 설계",
