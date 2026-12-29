@@ -129,12 +129,15 @@ const PROJECTS = [
       "출품용 시연 영상 · 콘텐츠 설명서 제출",
     ],
     media: [
+      { src: "https://youtu.be/19ajewNvaTw", caption: "시연 영상 — 세 스테이지 플레이" },
       { src: "assets/images/highseoul/shot-06.jpg", caption: "도심 스테이지 — 장애물을 밟고 오르기" },
       { src: "assets/images/highseoul/shot-04.jpg", caption: "체크포인트 — [F]로 스토리 보기" },
       { src: "assets/images/highseoul/shot-08.jpg", caption: "성곽 스테이지" },
       { src: "assets/images/highseoul/shot-02.jpg", caption: "시작 지점" },
     ],
-    links: {},
+    links: {
+      video: "https://youtu.be/19ajewNvaTw",
+    },
   },
   {
     id: "white-out",
@@ -166,12 +169,15 @@ const PROJECTS = [
       "경북 게임 페스티벌 출품용 시연 시나리오 정리",
     ],
     media: [
+      { src: "https://youtu.be/wsvAnBOB958", caption: "팀 빌드 시연 — 담당한 스킬트리 · 질병/부상 시스템은 영상에 나오지 않습니다" },
       { src: "assets/images/whiteout/class-diagram.svg", caption: "질병 · 부상 시스템 클래스 다이어그램" },
       { src: "assets/images/whiteout/state-machine.svg", caption: "상태이상 생명주기 상태 머신" },
       { src: "assets/images/whiteout/sequence-diagram.svg", caption: "지속 피해(DoT) 처리 시퀀스" },
       { src: "assets/images/whiteout/usecase-diagram.svg", caption: "질병 · 부상 유스케이스" },
     ],
-    links: {},
+    links: {
+      video: "https://youtu.be/wsvAnBOB958",
+    },
   },
 
   /* ===================== 🎮 대학교 · 개인 ===================== */
@@ -247,8 +253,14 @@ const PROJECTS = [
       "오픈월드형 '말세의 협객' 완성 및 PC 빌드",
       "강의와 다른 에셋 구성 및 기능 추가",
     ],
-    media: [],
-    links: {},
+    media: [
+      { src: "https://youtu.be/3aU2SFjkC74", caption: "던전 속 던전 — 전투 · 보스 · 보상" },
+      { src: "https://youtu.be/xgjZOJqD1p0", caption: "말세의 협객 — 퀘스트 · 전투 · 보스" },
+    ],
+    links: {
+      "던전 속 던전 영상": "https://youtu.be/3aU2SFjkC74",
+      "말세의 협객 영상": "https://youtu.be/xgjZOJqD1p0",
+    },
   },
   {
     id: "undead-survivor",
@@ -316,17 +328,20 @@ const PROJECTS = [
       "1차 · 2차 플레이 기록 비교 실험",
     ],
     media: [
+      { src: "https://youtu.be/FUynV-LId6w", caption: "시연 영상 — 야바위 · 도형 맞추기 · 타이밍 맞추기" },
       { src: "assets/images/brainshift/stage-select.png", caption: "스테이지 선택 화면" },
       { src: "assets/images/brainshift/experiment-data.png", caption: "실험 기록 — 1차 · 2차 비교" },
     ],
-    links: {},
+    links: {
+      video: "https://youtu.be/FUynV-LId6w",
+    },
   },
   {
     id: "pitch-maker",
     category: "game",
     era: "고등학교",
     title: "Pitch Maker",
-    subtitle: "동아리에서 만든 4레인 리듬 게임",
+    subtitle: "동아리에서 만든 5레인 리듬 게임",
     period: "2025.05 – 2025.06",
     type: "Club",
     event: "고교 동아리 프로젝트",
@@ -344,11 +359,14 @@ const PROJECTS = [
       "난이도 선택 · 플레이 · 뒤로 가기 버튼 등 메뉴 UI",
     ],
     media: [
-      { src: "assets/images/pitchmaker/shot-02.jpg", caption: "Unity 에디터 — 4레인 노트 판정선" },
+      { src: "https://youtu.be/0HhvrWa1PlQ", caption: "플레이 일부 — 노트가 내려오는 화면 (완성본 아님)" },
+      { src: "assets/images/pitchmaker/shot-02.jpg", caption: "Unity 에디터 — 5레인 노트 판정선" },
       { src: "assets/images/pitchmaker/shot-03.jpg", caption: "노트 타이밍 로그 확인" },
       { src: "assets/images/pitchmaker/logo.png", caption: "타이틀 로고 (픽셀 아트)" },
     ],
-    links: {},
+    links: {
+      video: "https://youtu.be/0HhvrWa1PlQ",
+    },
   },
   {
     id: "black-eyes",
@@ -399,8 +417,12 @@ const PROJECTS = [
       "C 언어 텍스트 RPG (고교 공동교육과정)",
       "A Day — 직접 기획한 스토리 게임 (기능 대부분 구현, 미완성)",
     ],
-    media: [],
-    links: {},
+    media: [
+      { src: "https://youtu.be/xKIUXDRWgj8", caption: "턴제 2D 로그라이크 · 유니탑 2D RPG 플레이" },
+    ],
+    links: {
+      video: "https://youtu.be/xKIUXDRWgj8",
+    },
   },
 
   /* ===================== 🛠 게임 외 프로젝트 ===================== */
@@ -436,6 +458,7 @@ const PROJECTS = [
       "Figma 기준 지도 UI 정렬, 팀 README의 지도 영역 문서화",
     ],
     media: [
+      { src: "https://youtu.be/IoK1qgigZF8", caption: "시연 영상 — 기록 남기기 · 경로 추천 · 사진 열기" },
       { src: "assets/images/onna/shot-05.jpg", caption: "AI 추천 경로 길안내 — 다음 자리까지 남은 시간" },
       { src: "assets/images/onna/shot-06.jpg", caption: "목적지 도착 — 흐릿했던 사진이 열림" },
       { src: "assets/images/onna/shot-03.jpg", caption: "기록 남기기 — 사진 + 한 줄" },
@@ -443,6 +466,7 @@ const PROJECTS = [
       { src: "assets/images/onna/map-ui-overview.png", caption: "지도 홈탭 화면 흐름 (Figma)" },
     ],
     links: {
+      video: "https://youtu.be/IoK1qgigZF8",
       github: "https://github.com/yelimk/Onna_Front",
     },
   },
