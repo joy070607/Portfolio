@@ -111,21 +111,21 @@ const PROJECTS = [
     type: ["Competition", "Team"],
     event: "제1회 서울 플레이업 AI 게임 챌린지 (NC AI) 출품 · 수료",
     teamSize: 3,
-    role: "기획 · 게임 개발 (팀 KG)",
+    role: "기획 · 개발 전담 (팀 KG)",
     engine: "Unity",
     platform: ["PC"],
     genre: "3D 점프맵 (항아리류)",
     tags: ["C#", "Gameplay", "3D", "NC AI VARCO"],
     thumbnail: "assets/images/highseoul/shot-06.jpg",
-    summary: "NC AI가 주최한 제1회 서울 플레이업 AI 게임 챌린지에 3인 팀으로 출품한 3D 점프맵 게임. 수료증 취득.",
+    summary: "NC AI가 주최한 제1회 서울 플레이업 AI 게임 챌린지에 3인 팀으로 출품한 3D 점프맵 게임. 기획과 개발 전체를 맡았습니다.",
     description:
       "서울의 높은 건물들을 점프맵 방식으로 올라가는 3D 항아리류 게임입니다. " +
       "고난이도보다는 올라가며 보이는 서울의 풍경과 장소 소개에 초점을 맞췄고, " +
       "NC AI의 생성형 AI 'VARCO'로 3D 모델을 제작해 활용했습니다.",
     contributions: [
       "게임 기획서 작성 — 컨셉, 핵심 기능, 스테이지(건물별) 구성",
-      "WASD 이동 · 점프 후 천천히 내려오는 조작과 체크포인트 구간 구현",
-      "VARCO로 생성할 3D 모델 목록 정리 및 맵 배치",
+      "게임 개발 전담 — 이동 · 점프 조작, 체크포인트, 스토리 보기 등 전체 기능 구현",
+      "VARCO로 3D 모델 일부 생성, 모델 목록 정리 및 맵 배치",
       "출품용 시연 영상 · 콘텐츠 설명서 제출",
     ],
     media: [
@@ -141,7 +141,7 @@ const PROJECTS = [
     category: "game",
     era: "대학교",
     title: "White Out",
-    subtitle: "빙하기 도시에서 살아남는 탑뷰 하드코어 생존 게임",
+    subtitle: "빙하기 도시에서 살아남는 쿼터뷰 하드코어 생존 게임",
     featured: true,
     status: "개발 중단",
     period: "2026.05 – 2026",
@@ -150,12 +150,12 @@ const PROJECTS = [
     role: "게임플레이 프로그래머",
     engine: "Unity",
     platform: ["PC"],
-    genre: "Top-down Survival / PvE",
+    genre: "Quarter-view Survival / PvE",
     tags: ["C#", "System Design", "UML", "Unit Test"],
     thumbnail: "assets/images/whiteout/class-diagram.svg",
     summary: "동아리 데브널 팀 프로젝트. 경북 게임 페스티벌에 출품했고, 스킬트리 · 질병/부상 시스템 설계와 구현을 맡았습니다. 현재는 개발 중단.",
     description:
-      "원인 모를 빙하기가 찾아온 도시에서 추위와 약탈자를 피해 살아남는 탑뷰 생존 게임입니다. " +
+      "원인 모를 빙하기가 찾아온 도시에서 추위와 약탈자를 피해 살아남는 쿼터뷰 생존 게임입니다. " +
       "기획 → 설계 → 설계 리뷰 → 구현 → 구현 리뷰 → 검증 단계로 문서를 남기며 시스템을 개발했고, " +
       "팀원들이 Claude Code · Codex · Gemini CLI에서 같은 코딩 기준을 쓰도록 AI 작업 지침도 만들었습니다.",
     contributions: [
@@ -528,10 +528,10 @@ const PROJECTS = [
 const ACTIVITIES = [
   { date: "2026.11", kind: "award", title: "멋쟁이사자처럼 단디톤 우수상", org: "멋쟁이사자처럼", desc: "위치 기반 사진 기록 앱 '온나' — 지도 기능 프론트엔드 담당", project: "onna" },
   { date: "2026.11", kind: "contest", title: "Official Unity Game Jam 출품", org: "itch.io", desc: "5인 팀 팀장으로 1주일 만에 완성", project: "your-luck-dealer" },
-  { date: "2026", kind: "festival", title: "경북 게임 페스티벌 출품", org: "동아리 데브널", desc: "탑뷰 생존 게임 White Out 시연 출품", project: "white-out" },
+  { date: "2026", kind: "festival", title: "경북 게임 페스티벌 출품", org: "동아리 데브널", desc: "쿼터뷰 생존 게임 White Out 시연 출품", project: "white-out" },
   { date: "2026.08", kind: "hackathon", title: "멋쟁이사자처럼 중앙 해커톤 참가", org: "멋쟁이사자처럼", desc: "공항 여정 안내 웹앱 HER-STORY", project: "herstory" },
   { date: "2026.08", kind: "hackathon", title: "멋쟁이사자처럼 교내 해커톤 참가", org: "멋쟁이사자처럼 금오공대", desc: "스타일링 매니지먼트 서비스 코디업", project: "codyup" },
-  { date: "2026.07", kind: "contest", title: "제1회 서울 플레이업 AI 게임 챌린지 출품 · 수료", org: "NC AI", desc: "3인 팀 '팀 KG'로 3D 점프맵 게임 출품", project: "high-seoul" },
+  { date: "2026.07", kind: "contest", title: "제1회 서울 플레이업 AI 게임 챌린지 출품 · 수료", org: "NC AI", desc: "3인 팀 '팀 KG'로 3D 점프맵 게임 출품 — 개발 전담", project: "high-seoul" },
   { date: "2026.05", kind: "hackathon", title: "멋쟁이사자처럼 아이디어톤 참가", org: "멋쟁이사자처럼 금오공대", desc: "AI 아이디어 검증 서비스 IdeaCheck AI", project: "ideacheck-ai" },
 ];
 
