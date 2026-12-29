@@ -86,7 +86,7 @@ const PROJECTS = [
       "팀원 브랜치 통합 및 디버깅",
     ],
     media: [
-      { src: "https://youtu.be/Aj41SFSrpYk", caption: "플레이 영상" },
+      { src: "https://youtu.be/_2njHGDyPkg", caption: "플레이 영상" },
       { src: "assets/images/yourluckdealer/shot-1.png", caption: "손님 대화 — 오늘의 행운의 숫자 힌트" },
       { src: "assets/images/yourluckdealer/shot-4.png", caption: "주문 — 숫자 7과 관련된 키링 요청" },
       { src: "assets/images/yourluckdealer/shot-5.png", caption: "레시피 노트 (Shift) — 숫자별 행운 부품 조합" },
@@ -96,7 +96,7 @@ const PROJECTS = [
     ],
     links: {
       github: "https://github.com/UGJ-YourLuckDealer",
-      video: "https://youtu.be/Aj41SFSrpYk",
+      video: "https://youtu.be/_2njHGDyPkg",
       play: "https://joy070607.itch.io/high-school-your-luck-dealer",
     },
   },
